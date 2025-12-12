@@ -1,0 +1,6 @@
+@JeuMB_HostAddress = http://localhost:5129
+
+GET {{JeuMB_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
